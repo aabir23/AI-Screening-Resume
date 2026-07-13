@@ -401,7 +401,7 @@ POST http://localhost:8080/screen?provider=anthropic
 
 # 👨‍💻 Author
 
-**Gayatri Shetkar**
+**Md Aabir Mustafa**
 
 Backend Developer | Java | Spring Boot | REST APIs | Microservices
 
